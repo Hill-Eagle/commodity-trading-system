@@ -1,0 +1,34 @@
+### Maven ###
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+*.jar
+*.war
+*.ear
+
+### Java ###
+*.class
+*.log
+*.ctxt
+.history
+*.dat
+*.ser
+!/.mvn/
+
+### IDE ###
+.idea/
+*.iml
+*.iws
+.settings/
+.project
+.classpath
+.vscode/
+*.swp
+*.swo
+
+### OS ###
+.DS_Store
+Thumbs.db
